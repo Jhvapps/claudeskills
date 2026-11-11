@@ -42,8 +42,8 @@ Soft gate. Every reel is tested before delivery. A hook blocks SendUserFile for 
    Folder: https://drive.google.com/drive/folders/1IkxfxLUfRM_hXQkFR5yCgfCXL6uHz_hs
    **Exception: Surf Side videos (any Surf Side / Surf Collective / Hove Lagoon reel or ad) go to the Surf Side
    folder instead** (`root_folder_id=1T5gyDABuo9rpdTFyt4ZNz4xYZr_huS9v`,
-   https://drive.google.com/drive/folders/1T5gyDABuo9rpdTFyt4ZNz4xYZr_huS9v), with the `.score.json` beside them
-   (Jack, 2026-11-11). Use `--drive-chunk-size 16M` and a `timeout`; a plain rclone upload hung once.
+   https://drive.google.com/drive/folders/1T5gyDABuo9rpdTFyt4ZNz4xYZr_huS9v). Videos only: do NOT upload the
+   `.score.json` there, it stays beside the local file (Jack, 2026-11-11). Use `--drive-chunk-size 16M` and a `timeout`; a plain rclone upload hung once.
    **Exception: Jack's personal-brand reels (his own Instagram, even if they show Tollgate) go to
    JHV Brand / JV EDITED VIDEOS instead** (`root_folder_id=15bXRmhcIt6We9x_zadaBAm9mL7UnDKIC`), keep their
    own names, put the `.score.json` beside them, and skip step 7 (captions go in the vault note).
