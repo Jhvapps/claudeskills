@@ -40,6 +40,9 @@ Soft gate. Every reel is tested before delivery. A hook blocks SendUserFile for 
    `rclone copy FILE "jackdrive,root_folder_id=1IkxfxLUfRM_hXQkFR5yCgfCXL6uHz_hs:"`
    (inline remote syntax; zsh will not split a `--drive-root-folder-id` variable).
    Folder: https://drive.google.com/drive/folders/1IkxfxLUfRM_hXQkFR5yCgfCXL6uHz_hs
+   **Exception: Jack's personal-brand reels (his own Instagram, even if they show Tollgate) go to
+   JHV Brand / JV EDITED VIDEOS instead** (`root_folder_id=15bXRmhcIt6We9x_zadaBAm9mL7UnDKIC`), keep their
+   own names, put the `.score.json` beside them, and skip step 7 (captions go in the vault note).
 7. **Captions sheet**: append one row with the Google Sheets MCP `append_values` to spreadsheet
    `1hTxVMwYE6AcmjJkbeEVPMMWqCHGysgepAWvsgudmGPc`, range `A1`. Columns:
    Date made | Brand | Reel | File (this folder) | Post as | Caption | Hashtags | Virality overall |
