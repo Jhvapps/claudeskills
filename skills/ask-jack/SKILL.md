@@ -19,7 +19,7 @@ Any non-trivial ask starts with the Skill `mattpocock-skills:grilling`: rounds o
 
 1. **Idea or "should I build this"** → `office-hours` (six forcing questions, saves a design doc).
 2. **Plan** → `plan-ceo-review` (think bigger or strip to essentials) → `autoplan` (runs CEO, design, eng, DX reviews with auto-decisions, one approval gate).
-3. **Build a site or page** → `design-shotgun` (variants) → `design-html` or `cinematic-hero-builder` → `design-review` (polish). One targeted move on a page or component ("make it bolder", "quieter", "fix the type", "tidy the spacing", "critique the pricing cards") → `impeccable <command> <target>`. Brand from a reference → `design-system`.
+3. **Build a site or page** → `design-shotgun` (variants) → `design-html` or `cinematic-hero-builder` → `design-review` (polish). One targeted move on a page or component ("make it bolder", "quieter", "fix the type", "tidy the spacing", "critique the pricing cards") → `impeccable <command> <target>`. Brand from a reference → `design-system`. Need a palette, font pairing, chart type or UX rule for a product ("what colours for a fintech app", "make the interface more appealing") → `ui-ux-pro-max` (local design data, run its search.py; vetted 2026-11-29).
 4. **Check it works** → `qa` (finds and fixes), `browse` (drive the site).
 5. **Ship** → `slop-check` first on any page, site or HTML deck (free detector; a blocker stops the ship) → `review` (pre-landing diff review) → `ship` (version, changelog, PR) → `land-and-deploy` (merge, verify prod). Touching prod? Wrap in `careful` or `guard`.
 6. **Pause or hand over** → `context-save` now, `context-restore` later. Jack can also type `/mattpocock-skills:handoff` for a portable doc.
