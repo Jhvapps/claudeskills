@@ -60,7 +60,7 @@ Cross-references to keep in mind:
 - **[page-cro](skills/marketing/cro/page-cro/SKILL.md)** — When the user wants to optimize, improve, or increase conversions on any marketing page — including homepage, landing pages, pricing pages, feature pages, or blog posts.
 - **[signup-flow-cro](skills/marketing/cro/signup-flow-cro/SKILL.md)** — When the user wants to optimize signup, registration, account creation, or trial activation flows.
 - **[onboarding-cro](skills/marketing/cro/onboarding-cro/SKILL.md)** — When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value.
-- **[form-cro](skills/marketing/cro/form-cro/SKILL.md)** — When the user wants to optimize any form that is NOT signup/registration — including lead capture forms, contact forms, demo request forms, application forms, survey forms, or c...
+- **[form-cro](skills/marketing/cro/form-cro/SKILL.md)** — When the user wants to optimize any form that is NOT signup/registration — including lead capture forms, contact forms, demo request forms, application forms, survey forms, or checkout forms.
 - **[popup-cro](skills/marketing/cro/popup-cro/SKILL.md)** — When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes.
 - **[paywall-upgrade-cro](skills/marketing/cro/paywall-upgrade-cro/SKILL.md)** — When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates.
 
@@ -69,7 +69,6 @@ Cross-references to keep in mind:
 - **[copywriting](skills/marketing/content-copy/copywriting/SKILL.md)** — When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or product pages.
 - **[copy-editing](skills/marketing/content-copy/copy-editing/SKILL.md)** — When the user wants to edit, review, or improve existing marketing copy, or refresh outdated content.
 - **[cold-email](skills/marketing/content-copy/cold-email/SKILL.md)** — Write B2B cold emails and follow-up sequences that get replies.
-- **[jack-email-system](skills/jack-email-system/SKILL.md)** — Full cold-email outreach operating system (LeadGen Jay method): the 3 Pillars (infrastructure, list, copy), Triple Tap framework, deliverability recovery, tool stack, signals & automation. Use for the whole outreach machine — domains/mailboxes, list building, deliverability/spam fixes, scaling. Pairs with `cold-email` (which is just the copywriting).
 - **[email-sequence](skills/marketing/content-copy/email-sequence/SKILL.md)** — When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program.
 - **[social-content](skills/marketing/content-copy/social-content/SKILL.md)** — When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other platforms.
 
@@ -98,28 +97,19 @@ Cross-references to keep in mind:
 - **[competitor-profiling](skills/marketing/sales-gtm/competitor-profiling/SKILL.md)** — When the user wants to research, profile, or analyze competitors from their URLs.
 - **[directory-submissions](skills/marketing/sales-gtm/directory-submissions/SKILL.md)** — When the user wants to submit their product to startup, SaaS, AI, agent, MCP, no-code, or review directories for backlinks, domain rating, and discovery.
 
-### Finance & Fundraising
+### 📐 Planning & Strategy
 
-- **[crowdfunding](skills/crowdfunding/SKILL.md)** — When Jack wants to plan, evaluate, or run a crowdfunding raise — equity, reward-based, community shares for a pub, or debt/revenue-based finance. Covers platform choice, fees, SEIS/EIS eligibility, marketing playbook, and named case studies.
-- **[decision-council](skills/decision-council/SKILL.md)** — Eight advisor lenses (Bezos, Hormozi, Gary Vee, Buffett, Wickman, Martell, Paul Graham, hospitality operator) score Jack's options, argue the disagreements, and return SIGN OFF / SIGN OFF WITH CONDITIONS / DO NOT SIGN OFF, written to the vault's 30 Decisions. Use for "should I", "sign this off", "council", "go or no-go". Quick mode for two-way doors, full parallel council for one-way doors.
-- **[ask-jack](skills/ask-jack/SKILL.md)** — The router. Read when unsure which skill fits or when Jack describes a job in plain English: maps idea → plan → build → ship, decisions, offers, leads, marketing, raises, bugs, security, design, media, automation and Halfseat engineering to the exact skill. Must be updated the day any skill changes.
-- **[reel-test](skills/reel-test/SKILL.md)**: Mandatory test before any reel reaches Jack. Scores it on Higgsfield Virality Predictor (pass 60 overall / 50 hook, one rework round), logs the score in the vault, uploads to the Reels Drive folder and adds the caption + hashtags row to the "Reel captions" sheet. gate.py hook blocks sending unscored videos.
-- **[slop-check](skills/slop-check/SKILL.md)**: Slop score (0-10, ACCEPT / FIX FIRST / SEND BACK, top 3 fixes) for a page, site, HTML deck or copy. Jack's own work before it ships, or outside work. Runs the vendored impeccable detector (~/repos/vendor-skills/impeccable, offline) plus a look and a copy checklist; writes a vault note.
-- **[app-masters](skills/app-masters/SKILL.md)**: Every piece of advice from the App Masters YouTube channel (1,029 transcribed uploads, 2014 to 2026) as 732 dated rules, each labelled Current, Check first or Dead after a freshness check. 19 topic files (ASO, product page, paywalls and pricing, onboarding, retention, Apple Ads, Meta ads, ad creative, influencers, launch and virality, metrics, games, policy and more) plus a step-by-step app review procedure. Use for app marketing, store listings, pricing, onboarding, retention, app ads, or reviewing any app.
-
-### Planning & Strategy
-
-- **[autoplan](skills/autoplan/SKILL.md)** — Auto-review pipeline — reads the full CEO, design, eng, and DX review skills from disk and runs them sequentially with auto-decisions using 6 decision principles.
+- **[autoplan](skills/autoplan/SKILL.md)** — Auto-review pipeline — runs the CEO, design, eng and DX reviews in order (lean run: one reviewer), auto-deciding.
 - **[plan-ceo-review](skills/plan-ceo-review/SKILL.md)** — CEO/founder-mode plan review.
 - **[plan-design-review](skills/plan-design-review/SKILL.md)** — Designer's eye plan review — interactive, like CEO and Eng review.
 - **[plan-devex-review](skills/plan-devex-review/SKILL.md)** — Interactive developer experience plan review.
-- **[plan-eng-review](skills/plan-eng-review/SKILL.md)** — Eng manager-mode plan review.
+- **[plan-eng-review](skills/plan-eng-review/SKILL.md)** — Use when you plan a feature before building it, or review a plan: locks in architecture, data flow, diagrams, edge cases, test coverage and performance.
 - **[plan-tune](skills/plan-tune/SKILL.md)** — Self-tuning question sensitivity + developer psychographic for gstack (v1: observational).
 - **[office-hours](skills/office-hours/SKILL.md)** — YC Office Hours — two modes.
 - **[sparc-methodology](skills/sparc-methodology/SKILL.md)** — SPARC development workflow: Specification, Pseudocode, Architecture, Refinement, Completion.
 - **[agent-goal-planner](skills/agent-goal-planner/SKILL.md)** — Agent skill for goal-planner - invoke with $agent-goal-planner
 
-### Multi-Agent & Swarms
+### 🐝 Multi-Agent & Swarms
 
 - **[hive-mind](skills/hive-mind/SKILL.md)** — Byzantine fault-tolerant consensus and distributed coordination.
 - **[hive-mind-advanced](skills/hive-mind-advanced/SKILL.md)** — Advanced Hive Mind collective intelligence system for queen-led multi-agent coordination with consensus mechanisms and persistent memory
@@ -128,68 +118,100 @@ Cross-references to keep in mind:
 - **[agent-queen-coordinator](skills/agent-queen-coordinator/SKILL.md)** — Agent skill for queen-coordinator - invoke with $agent-queen-coordinator
 - **[agent-orchestrator-task](skills/agent-orchestrator-task/SKILL.md)** — Agent skill for orchestrator-task - invoke with $agent-orchestrator-task
 
-### Automation & Workflows
+### ⚙️ Automation & Workflows
 
 - **[workflow-automation](skills/workflow-automation/SKILL.md)** — Workflow creation, execution, and template management.
 - **[hooks-automation](skills/hooks-automation/SKILL.md)** — Automated coordination, formatting, and learning from Claude Code operations using intelligent hooks with MCP integration.
 - **[skill-builder](skills/skill-builder/SKILL.md)** — Create new Claude Code Skills with proper YAML frontmatter, progressive disclosure structure, and complete directory organization.
 - **[memory-management](skills/memory-management/SKILL.md)** — AgentDB memory system with HNSW vector search.
 
-### Shipping & Deploy
+### 🚀 Shipping & Deploy
 
-- **[ship](skills/ship/SKILL.md)** — Ship workflow: detect + merge base branch, run tests, review diff, bump VERSION, update CHANGELOG, commit, push, create PR.
+- **[ship](skills/ship/SKILL.md)** — Ship it: merge the base, run tests, review the diff, bump VERSION and CHANGELOG, push and create a PR.
 - **[land-and-deploy](skills/land-and-deploy/SKILL.md)** — Land and deploy workflow.
 - **[setup-deploy](skills/setup-deploy/SKILL.md)** — Configure deployment settings for /land-and-deploy.
-- **[document-release](skills/document-release/SKILL.md)** — Post-ship documentation update.
+- **[document-release](skills/document-release/SKILL.md)** — Release documentation audit.
 - **[retro](skills/retro/SKILL.md)** — Weekly engineering retrospective.
-- **[review](skills/review/SKILL.md)** — Pre-landing PR review.
+- **[review](skills/review/SKILL.md)** — Use when you review a diff before it lands: local changes, a branch or a PR.
 
-### QA & Testing
+### 🧪 QA & Testing
 
-- **[qa](skills/qa/SKILL.md)** — Systematically QA test a web application and fix bugs found.
-- **[qa-only](skills/qa-only/SKILL.md)** — Report-only QA testing.
-- **[browse](skills/browse/SKILL.md)** — Fast headless browser for QA testing and site dogfooding.
-- **[benchmark](skills/benchmark/SKILL.md)** — Performance regression detection using the browse daemon.
+- **[qa](skills/qa/SKILL.md)** — Use when you test the site, API or CLI and fix bugs.
+- **[qa-only](skills/qa-only/SKILL.md)** — Report browser/API/CLI/job/worker/webhook bugs.
+- **[browse](skills/browse/SKILL.md)** — Drive a real browser through Aside: open a page, read it, click through a flow, take screenshots, check console errors.
+- **[benchmark](skills/benchmark/SKILL.md)** — Web performance regression detection.
 - **[canary](skills/canary/SKILL.md)** — Post-deploy canary monitoring.
 - **[health](skills/health/SKILL.md)** — Code quality dashboard.
-- **[investigate](skills/investigate/SKILL.md)** — Systematic debugging with root cause investigation.
 
-### Design & UI
+### 🎨 Design & UI
 
-- **[design-consultation](skills/design-consultation/SKILL.md)** — Design consultation: understands your product, researches the landscape, proposes a complete design system (aesthetic, typography, color, layout, spacing, motion), and generates...
+- **[design-consultation](skills/design-consultation/SKILL.md)** — Design consultation: understands your product, researches the landscape, proposes a complete design system (aesthetic, typography, color, layout, spacing, motion), and generates font+color preview.
 - **[design-html](skills/design-html/SKILL.md)** — Design finalization: generates production-quality Pretext-native HTML/CSS.
-- **[design-review](skills/design-review/SKILL.md)** — Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems, AI slop patterns, and slow interactions — then fixes them.
+- **[design-review](skills/design-review/SKILL.md)** — Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems, AI slop patterns, and slow interactions — then fixes them; --build checks UI while you build it.
 - **[design-shotgun](skills/design-shotgun/SKILL.md)** — Design shotgun: generate multiple AI design variants, open a comparison board, collect structured feedback, and iterate.
-- **[design-system](skills/design-system/SKILL.md)** — Extract a brand's design from any reference the user provides (site URL, screenshot, or existing assets) and generate a full design system reference page AND a 1-page A4 brand b...
+- **[design-system](skills/design-system/SKILL.md)** — Extract a brand's design from any reference the user provides (site URL, screenshot, or existing assets) and generate a full design system reference page AND a 1-page A4 brand book PDF.
 - **[cinematic-hero-builder](skills/cinematic-hero-builder/SKILL.md)** — End-to-end premium website builder — from business URL to cinematic $15k-looking site.
 - **[marp-slides](skills/marp-slides/SKILL.md)** — Create beautiful MARP presentation decks with SVG charts, interactive elements, dashboard components, animations, dark/light themes.
 - **[devex-review](skills/devex-review/SKILL.md)** — Live developer experience audit.
 
-### Context & Memory
+### 🧠 Context & Memory
 
 - **[context-save](skills/context-save/SKILL.md)** — Save working context.
 - **[context-restore](skills/context-restore/SKILL.md)** — Restore working context saved earlier by /context-save.
 - **[learn](skills/learn/SKILL.md)** — Manage project learnings.
 
-### Safety & Guardrails
+### 🛡️ Safety & Guardrails
 
 - **[careful](skills/careful/SKILL.md)** — Safety guardrails for destructive commands.
 - **[freeze](skills/freeze/SKILL.md)** — Restrict file edits to a specific directory for the session.
 - **[guard](skills/guard/SKILL.md)** — Full safety mode: destructive command warnings + directory-scoped edits.
 - **[unfreeze](skills/unfreeze/SKILL.md)** — Clear the freeze boundary set by /freeze, allowing edits to all directories again.
-- **[cso](skills/cso/SKILL.md)** — Chief Security Officer mode.
 
-### Browser & Integrations
+### 🌐 Browser & Integrations
 
 - **[open-gstack-browser](skills/open-gstack-browser/SKILL.md)** — Launch GStack Browser — AI-controlled Chromium with the sidebar extension baked in.
-- **[connect-chrome](skills/connect-chrome/SKILL.md)** — Launch GStack Browser — AI-controlled Chromium with the sidebar extension baked in.
 - **[setup-browser-cookies](skills/setup-browser-cookies/SKILL.md)** — Import cookies from your real Chromium browser into the headless browse session.
 - **[pair-agent](skills/pair-agent/SKILL.md)** — Pair a remote AI agent with your browser.
 - **[codex](skills/codex/SKILL.md)** — OpenAI Codex CLI wrapper — three modes.
 
-### Setup & Admin
+### 🔧 Setup & Admin
 
 - **[gstack-upgrade](skills/gstack-upgrade/SKILL.md)** — Upgrade gstack to the latest version.
+
+### Other
+
+- **[app-masters](skills/app-masters/SKILL.md)** — Grow, price and review mobile apps using every piece of advice from the App Masters YouTube channel (Steve P.
+- **[ask-jack](skills/ask-jack/SKILL.md)** — The router over Jack's skills and flows.
+- **[benchmark-models](skills/benchmark-models/SKILL.md)** — Cross-model benchmark for gstack skills.
+- **[build-check](skills/build-check/SKILL.md)** — Use when coding: run the checks and tests /gstack-ship picks until green.
+- **[captain](skills/captain/SKILL.md)** — Run a crew of coding agents from one controller (also /crew): lanes send READY blocks and never merge; the controller merges through trains, keeps the digest, relays approvals, fixes flakes daily.
+- **[crowdfunding](skills/crowdfunding/SKILL.md)** — When Jack wants to plan, evaluate, or run a crowdfunding raise — equity crowdfunding, reward-based (Kickstarter/Indiegogo), community shares for a pub, or debt/revenue-based finance as an alternative.
+- **[decision-council](skills/decision-council/SKILL.md)** — Run a business decision past a simulated council of advisor lenses (Bezos strategy, Hormozi offers and money, Gary Vee attention, Buffett capital, Wickman operations, Martell founder time, Paul Graham product, plus a hospitality floor operator) that score the options, argue the disagreements, and return a SIGN OFF / SIGN OFF WITH CONDITIONS / DO NOT SIGN OFF verdict written to the Obsidian vault.
+- **[design-motion](skills/design-motion/SKILL.md)** — Design motion: animate UI in code, or loop an approved design as MP4/GIF.
+- **[deslop-shared-libs](skills/deslop-shared-libs/SKILL.md)** — Find worthwhile shared-code extractions in recent work.
+- **[diagram](skills/diagram/SKILL.md)** — Turn an English description (or mermaid source) into a diagram triplet: the source, an editable .
+- **[document-generate](skills/document-generate/SKILL.md)** — Generate missing documentation from scratch for a feature, module, or entire project.
+- **[eval-plan](skills/eval-plan/SKILL.md)** — Preregister a paid eval (bars, arms, decoys, stop rules), dry-run it at zero cost, then run a three-item priced pilot whose spend table gates approval.
+- **[ios-clean](skills/ios-clean/SKILL.md)** — Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app.
+- **[ios-design-review](skills/ios-design-review/SKILL.md)** — Visual design audit for iOS apps on real hardware.
+- **[ios-fix](skills/ios-fix/SKILL.md)** — Autonomous iOS bug fixer.
+- **[ios-qa](skills/ios-qa/SKILL.md)** — Live-device iOS QA for SwiftUI apps.
+- **[ios-sync](skills/ios-sync/SKILL.md)** — Regenerate the iOS debug bridge against the latest upstream gstack templates.
+- **[jack-email-system](skills/jack-email-system/SKILL.md)** — Plan, write, and troubleshoot B2B cold email outreach the LeadGen Jay way.
+- **[landing-report](skills/landing-report/SKILL.md)** — Read-only queue dashboard for workspace-aware ship.
+- **[make-pdf](skills/make-pdf/SKILL.md)** — Always read first before any PDF (letters, essays, reports, resumes); don't hand-code ReportLab, WeasyPrint or fpdf: one command turns markdown into a finished PDF, faster.
+- **[modernize](skills/modernize/SKILL.md)** — Bring an aging PR onto its current base and decide: MODERNIZE, REWORK or CLOSE.
+- **[reel-test](skills/reel-test/SKILL.md)** — Mandatory test before any reel reaches Jack.
+- **[runaway-stopper](skills/runaway-stopper/SKILL.md)** — Find runaway Capy threads and subagents, stop or rotate them safely, and prevent repeats.
+- **[scrape](skills/scrape/SKILL.md)** — Pull data from a web page through the Aside browser — your real, already signed-in sessions.
+- **[setup-gbrain](skills/setup-gbrain/SKILL.md)** — Set up gbrain for this coding agent: install the CLI, initialize a local PGLite or Supabase brain, register MCP, capture per-remote trust policy.
+- **[skillify](skills/skillify/SKILL.md)** — Codify the most recent successful /scrape flow into a permanent browser-skill on disk.
+- **[slop-check](skills/slop-check/SKILL.md)** — Slop score for a page, site, HTML deck or copy: Jack's own work before it ships, or work someone handed him.
+- **[spec](skills/spec/SKILL.md)** — Turn vague intent into a precise, executable spec in five phases.
+- **[sync-gbrain](skills/sync-gbrain/SKILL.md)** — Keep gbrain current with this repo's code and refresh agent search guidance in CLAUDE.
+- **[test-audit](skills/test-audit/SKILL.md)** — Find low-value or duplicate tests and the test-only code they keep alive.
+- **[ubicloud](skills/ubicloud/SKILL.md)** — Run a heavy suite, build or eval on an ephemeral 16-vCPU Ubicloud VM: TTL-named VMs, a reaper, quota preflight and a hang watchdog.
+- **[write-skill](skills/write-skill/SKILL.md)** — Write a new agent skill or improve one without bloat: the edit ladder, levels, drift and size checks, full diets.
 
 ## 📦 Structure
 
@@ -229,4 +251,4 @@ Claude Code still discovers skills flat via symlinks at `~/.claude/skills/<name>
 
 ---
 
-**Total skills: 92** — maintained by Jack ([@Jhvapps](https://github.com/Jhvapps)).
+**Total skills: 121** — maintained by Jack ([@Jhvapps](https://github.com/Jhvapps)).
